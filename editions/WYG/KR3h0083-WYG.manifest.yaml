@@ -1,0 +1,44 @@
+canonical_identifier: bkk:krp/KR3h0083/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3h0083/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 古今刀劍錄
+  date: '2015-08-24 23:16:49.703153'
+  source:
+    repository: kanripo
+    path: KR3h0083
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3h0083_000-WYG.yaml, hash: 'sha256:5e37e9d7a5c6ebb7b78a219c92dc4000fd74dd4360ecf544de1e359097ea600f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3h0083_000-WYG.markers.yaml, hash: 'sha256:9348f9a97326bcb109b375adf0b31dec6fd8aecb5b349b30a8f2a21a0551ffdb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3h0083_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 673
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3h0083_WYG_000-4a
+    span:
+    - body
+    - 673
+    - 3359
+  label: 古今刀劍録
+  type: section
+  level: 1
+hash: sha256:8c4f82c85665bc6c1735e4808d43700b8fdcbe0fd44bcbd692ee459587f7dca1
