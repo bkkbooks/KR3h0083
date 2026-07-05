@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3h0083_000.yaml, hash: 'sha256:e3fa919ae7d9fc4dcc5867eb398b25457371be4b0da6c7b68022228269d3b1f7'}
+  - {seq: 0, filename: KR3h0083_000.yaml, hash: 'sha256:01eb17a90891d748ceebb7d0f769908a4621ebd5b9655e8794f478b1d921927b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3h0083_000.markers.yaml, hash: 'sha256:048f8862791ef4495346fab2f4791bab969877baf85d90218936292e4e992fa8'}
+  - {seq: 0, role: markers, filename: assets/KR3h0083_000.markers.yaml, hash: 'sha256:d56d72238fcd9c3d8b61f6afde1f212d67be96196d2a1189521190a0ecbd89b3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,7 +44,4 @@ table_of_contents:
   label: 古今刀劍録
   type: section
   level: 1
-hash: sha256:3343be439dcb2891ddaa486f8055e5d45cb41a2b7bb97b20b7cc68c97c9d6c87
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:19621b5cf4108dae17b82a5daa6093a8a474d55dc4f79fc72fa439d7d78548cc
