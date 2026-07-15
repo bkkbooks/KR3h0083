@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3h0083/v1
 canonical_location: https://kanripo.org/bkk/KR3h0083/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 古今刀劍錄
   date: '2015-08-24 23:16:49.703153'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3h0083_000.yaml, hash: 'sha256:01eb17a90891d748ceebb7d0f769908a4621ebd5b9655e8794f478b1d921927b'}
+  - {seq: 0, filename: KR3h0083_000.yaml, hash: 'sha256:50dd9c19adecaddc99aeb099ca8a0171ef77df3ec6cae401591d5db9dc8aa626'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3h0083_000.markers.yaml, hash: 'sha256:d56d72238fcd9c3d8b61f6afde1f212d67be96196d2a1189521190a0ecbd89b3'}
+  - {seq: 0, role: markers, filename: assets/KR3h0083_000.markers.yaml, hash: 'sha256:84920b1e4917f3e89c8f6b892610918558660b268799039e057a3957bb53ba7d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,4 +44,7 @@ table_of_contents:
   label: 古今刀劍録
   type: section
   level: 1
-hash: sha256:19621b5cf4108dae17b82a5daa6093a8a474d55dc4f79fc72fa439d7d78548cc
+hash: sha256:3333559e47abe312a543c020f836b99f3969746e3e13a3ac14b33749a711f1fd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
