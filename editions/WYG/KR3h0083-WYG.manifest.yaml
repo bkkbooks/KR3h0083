@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3h0083_000-WYG.yaml, hash: 'sha256:5e37e9d7a5c6ebb7b78a219c92dc4000fd74dd4360ecf544de1e359097ea600f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3h0083_000-WYG.markers.yaml, hash: 'sha256:9348f9a97326bcb109b375adf0b31dec6fd8aecb5b349b30a8f2a21a0551ffdb'}
+  - {seq: 0, role: markers, filename: assets/KR3h0083_000-WYG.markers.yaml, hash: 'sha256:966486ad1ac15920eca93775d97af11273f7a169d53bd9e1e02d8d5f70049bf3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -41,4 +41,4 @@ table_of_contents:
   label: 古今刀劍録
   type: section
   level: 1
-hash: sha256:8c4f82c85665bc6c1735e4808d43700b8fdcbe0fd44bcbd692ee459587f7dca1
+hash: sha256:4fdbe9994f58115767006d69aff2433da697503ef74db57e70be5da41f84bead
